@@ -1,0 +1,8 @@
+{
+  "name": "Annu AI Assistant",
+  "description": "A browser-based AI assistant that follows voice commands to search the web, play music, and send messages.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
